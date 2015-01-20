@@ -4,7 +4,7 @@ This page assumes your application already starts a basic Spring context.
 
 ## Java Config
 
-The easiest way to configure authentication is through the `void configure(AuthenticationManagerBuilder auth)` method:
+The easiest way to configure authentication is through the `void configure(AuthenticationManagerBuilder auth)` method (available by extending `GlobalMethodSecurityConfiguration`).
 
 ``` java
 @Override
@@ -18,3 +18,5 @@ protected void configure(AuthenticationManagerBuilder auth) throws Exception {
     /* ... */
 }
 ```
+
+Refer to [SecurityConfiguration](../../blob/master/src/main/java/com/iampfac/howto/spring/security/config/SecurityConfiguration.java) for a working example.
