@@ -19,4 +19,4 @@ protected void configure(AuthenticationManagerBuilder auth) throws Exception {
 }
 ```
 
-Refer to [SecurityConfiguration](../../blob/master/src/main/java/com/iampfac/howto/spring/security/config/SecurityConfiguration.java) for a working example.
+Refer to [SecurityConfiguration](../blob/master/src/main/java/com/iampfac/howto/spring/security/config/SecurityConfiguration.java) for a working example.
